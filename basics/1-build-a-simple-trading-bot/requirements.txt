@@ -1,0 +1,2 @@
+investing-algorithm-framework==7.0.1
+pyindicators==0.11.0
